@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Ad Radar (AdRadar MCP) is a remote Model Context Protocol server that lets AI agents search the public Meta Ad Library and TikTok Creative Center Top Ads, classify sales angles, and compute a 0-100 Winning Score.
+Ad Radar (AdRadar MCP) is a remote Model Context Protocol server that lets AI agents search the public Meta Ad Library and Google Ads Transparency Center, classify sales angles, and compute a 0-100 Winning Score.
 
-**Areas:** AdTech · Artificial Intelligence · Advertising · Meta · TikTok
+**Areas:** AdTech · Artificial Intelligence · Advertising · Meta · Google Ads
 
 ## AdRadar on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for AdRadar is published on APIs.io rather than in this repo
 
 ### APIs (1)
 
-- [AdRadar MCP](https://apis.io/apis/adradarmcp-cloud/adradar-mcp/) — AdRadar MCP provides tools to search the public Meta Ad Library and TikTok Creative Center, classify ads, and check credit balance.
+- [AdRadar MCP](https://apis.io/apis/adradarmcp-cloud/adradar-mcp/) — AdRadar MCP provides tools to search the public Meta Ad Library and Google Ads Transparency Center, classify ads, and check credit balance.
 
 ### Published properties
 
